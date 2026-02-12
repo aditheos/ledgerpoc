@@ -1,4 +1,4 @@
-using com.mbec.ledgerpoc as db from '../db/schema';
+using com.aditheos.ledgerpoc as db from '../db/schema';
 
 service LedgerService @(path: '/LedgerService'){
     entity Accounts as projection on db.Accounts;

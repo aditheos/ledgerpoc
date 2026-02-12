@@ -10,7 +10,7 @@
 |**Service URL**<br>http://localhost:4004/LedgerService/|
 |**Module Name**<br>transactions|
 |**Application Title**<br>Account Transfers|
-|**Namespace**<br>com.mbec.ledgerpoc|
+|**Namespace**<br>com.aditheos.ledgerpoc|
 |**UI5 Theme**<br>sap_horizon|
 |**UI5 Version**<br>1.144.0|
 |**Enable TypeScript**<br>False|
@@ -25,7 +25,7 @@ Account Transfers
 
 -   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated app, start your CAP project:  and navigate to the following location in your browser:
 
-http://localhost:4004/com.mbec.ledgerpoc.transactions/index.html
+http://localhost:4004/com.aditheos.ledgerpoc.transactions/index.html
 
 #### Pre-requisites:
 

@@ -3,7 +3,7 @@ sap.ui.define(
     function (Component) {
         "use strict";
 
-        return Component.extend("com.mbec.ledgerpoc.transactions.Component", {
+        return Component.extend("com.aditheos.ledgerpoc.transactions.Component", {
             metadata: {
                 manifest: "json"
             }

@@ -10,7 +10,7 @@
 |**Service URL**<br>http://localhost:4004/LedgerService/|
 |**Module Name**<br>accounts|
 |**Application Title**<br>Manage Accounts|
-|**Namespace**<br>com.mbec.ledgerpoc|
+|**Namespace**<br>com.aditheos.ledgerpoc|
 |**UI5 Theme**<br>sap_horizon|
 |**UI5 Version**<br>1.144.0|
 |**Enable TypeScript**<br>False|

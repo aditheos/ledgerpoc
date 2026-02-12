@@ -2,7 +2,7 @@
 
 specVersion: "4.0"
 metadata:
-  name: com.mbec.ledgerpoc.accounts
+  name: com.aditheos.ledgerpoc.accounts
 type: application
 server:
   customMiddleware:

@@ -8,7 +8,7 @@ sap.ui.define(['sap/fe/test/ListReport'], function(ListReport) {
 
     return new ListReport(
         {
-            appId: 'com.mbec.ledgerpoc.transactions',
+            appId: 'com.aditheos.ledgerpoc.transactions',
             componentId: 'TransactionsList',
             contextPath: '/Transactions'
         },

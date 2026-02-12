@@ -14,8 +14,8 @@
   },
   "scripts": {
     "start": "cds-serve",
-    "watch-accounts": "cds watch --open com.mbec.ledgerpoc.accounts/index.html?sap-ui-xx-viewCache=false --livereload false",
-    "watch-transactions": "cds watch --open com.mbec.ledgerpoc.transactions/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "watch-accounts": "cds watch --open com.aditheos.ledgerpoc.accounts/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-transactions": "cds watch --open com.aditheos.ledgerpoc.transactions/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "cds": {
     "requires": {

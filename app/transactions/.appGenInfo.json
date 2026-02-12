@@ -8,7 +8,7 @@
     "appName": "transactions",
     "appTitle": "Account Transfers",
     "appDescription": "Account Transfers",
-    "appNamespace": "com.mbec.ledgerpoc",
+    "appNamespace": "com.aditheos.ledgerpoc",
     "ui5Theme": "sap_horizon",
     "ui5Version": "1.144.0",
     "enableEslint": false,
@@ -23,6 +23,6 @@
         "value": "Transactions"
       }
     ],
-    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/com.mbec.ledgerpoc.transactions/index.html"
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/com.aditheos.ledgerpoc.transactions/index.html"
   }
 }

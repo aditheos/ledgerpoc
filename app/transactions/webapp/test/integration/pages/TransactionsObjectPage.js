@@ -8,7 +8,7 @@ sap.ui.define(['sap/fe/test/ObjectPage'], function(ObjectPage) {
 
     return new ObjectPage(
         {
-            appId: 'com.mbec.ledgerpoc.transactions',
+            appId: 'com.aditheos.ledgerpoc.transactions',
             componentId: 'TransactionsObjectPage',
             contextPath: '/Transactions'
         },

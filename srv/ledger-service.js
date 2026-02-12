@@ -49,7 +49,7 @@ const { resolveObjectURL } = require('buffer');
             const rows = await this.parseCSV(buffer, "Load");
             
             //console.log(Object.keys(cds.model.definitions).filter(k => k.includes('TransType')));
-            const TransType = cds.model.definitions['com.mbec.ledgerpoc.TransType'].enum
+            const TransType = cds.model.definitions['com.aditheos.ledgerpoc.TransType'].enum
 
             //console.log(file);
             //console.log(buffer);
@@ -121,8 +121,8 @@ const { resolveObjectURL } = require('buffer');
             const txn = cds.tx(req);
             const buffer = Buffer.from(file, 'base64');
             const rows = await this.parseCSV(buffer, "Transfer");
-            const TransType = cds.model.definitions['com.mbec.ledgerpoc.TransType'].enum
-            const TransStatus = cds.model.definitions['com.mbec.ledgerpoc.TransStatus'].enum
+            const TransType = cds.model.definitions['com.aditheos.ledgerpoc.TransType'].enum
+            const TransStatus = cds.model.definitions['com.aditheos.ledgerpoc.TransStatus'].enum
             
             //console.log("Rows:", rows);
             let successRecords = 0;

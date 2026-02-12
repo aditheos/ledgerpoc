@@ -1,4 +1,4 @@
-namespace com.mbec.ledgerpoc;
+namespace com.aditheos.ledgerpoc;
 using { cuid, managed, Currency } from '@sap/cds/common';
 
 /* Leaving Company Entity out of scope 

@@ -1,7 +1,7 @@
 {
   "_version": "1.81.0",
   "sap.app": {
-    "id": "com.mbec.ledgerpoc.accounts",
+    "id": "com.aditheos.ledgerpoc.accounts",
     "type": "application",
     "i18n": "i18n/i18n.properties",
     "applicationVersion": {
@@ -74,7 +74,7 @@
       "i18n": {
         "type": "sap.ui.model.resource.ResourceModel",
         "settings": {
-          "bundleName": "com.mbec.ledgerpoc.accounts.i18n.i18n"
+          "bundleName": "com.aditheos.ledgerpoc.accounts.i18n.i18n"
         }
       },
       "": {
@@ -131,14 +131,14 @@
                   },
                   "actions": {
                     "loadBalances": {
-                      "press": ".extension.com.mbec.ledgerpoc.accounts.ext.controller.AccountsListExt.UploadBalances",
+                      "press": ".extension.com.aditheos.ledgerpoc.accounts.ext.controller.AccountsListExt.UploadBalances",
                       "visible": true,
                       "enabled": true,
                       "requiresSelection": false,
                       "text": "{i18n>loadBalances}"
                     },
                     "uploadTransactions": {
-                      "press": ".extension.com.mbec.ledgerpoc.accounts.ext.controller.AccountsListExt.UploadTransactions",
+                      "press": ".extension.com.aditheos.ledgerpoc.accounts.ext.controller.AccountsListExt.UploadTransactions",
                       "visible": true,
                       "enabled": true,
                       "requiresSelection": false,
@@ -167,7 +167,7 @@
       "extensions": {
         "sap.ui.controllerExtensions": {
           "sap.fe.templates.ListReport.ListReportController": {
-            "controllerName": "com.mbec.ledgerpoc.accounts.ext.controller.AccountsListExt"
+            "controllerName": "com.aditheos.ledgerpoc.accounts.ext.controller.AccountsListExt"
           }
         }
       }

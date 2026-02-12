@@ -5,13 +5,13 @@ sap.ui.define([
 ], function (ControllerExtension, Fragment, MessageToast) {
 	'use strict';
 
-	return ControllerExtension.extend('com.mbec.ledgerpoc.accounts.ext.controller.AccountsListExt', {
+	return ControllerExtension.extend('com.aditheos.ledgerpoc.accounts.ext.controller.AccountsListExt', {
 		// this section allows to extend lifecycle hooks or hooks provided by Fiori elements
 		override: {
 			/**
              * Called when a controller is instantiated and its View controls (if available) are already created.
              * Can be used to modify the View before it is displayed, to bind event handlers and do other one-time initialization.
-             * @memberOf com.mbec.ledgerpoc.accounts.ext.controller.AccountsListExt
+             * @memberOf com.aditheos.ledgerpoc.accounts.ext.controller.AccountsListExt
              */
 			onInit: function () {
 				// you can access the Fiori elements extensionAPI via this.base.getExtensionAPI
@@ -196,7 +196,7 @@ sap.ui.define([
             if (!this._oBalancesDialog) {
                 Fragment.load({
                     id: this.getView().getId(),
-                    name: "com.mbec.ledgerpoc.accounts.ext.view.fragments.LoadBalances",
+                    name: "com.aditheos.ledgerpoc.accounts.ext.view.fragments.LoadBalances",
                     controller: this
                 }).then(function (oDialog) {
                     this._oBalancesDialog = oDialog;
@@ -212,7 +212,7 @@ sap.ui.define([
             if (!this._oTransactionsDialog) {
                 Fragment.load({
                     id: this.getView().getId(),
-                    name: "com.mbec.ledgerpoc.accounts.ext.view.fragments.UploadTransactions",
+                    name: "com.aditheos.ledgerpoc.accounts.ext.view.fragments.UploadTransactions",
                     controller: this
                 }).then(function (oDialog) {
                     this._oTransactionsDialog = oDialog;
