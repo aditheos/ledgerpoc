@@ -23,7 +23,7 @@
         "[development]": {
           "kind": "sqlite",
           "credentials": {
-            "url": "./db/ledgerpoc.sqlite"
+            "url": "./db/sqlites/ledgerpoc.sqlite"
           }
         }
       }

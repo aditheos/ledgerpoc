@@ -125,6 +125,13 @@ with the PoC:
 ├── db/
 │ └── schema.cds # Data model (entities, enums)
 ├── srv/
+│ ├──domain/
+│ | └──balance-loader.js
+│ | └──load-balance-validator.js
+│ | └──transaction-processor.js
+│ | └──transaction-validator.js
+│ ├──parser/
+│ | └──csv-parser.js
 │ ├── ledger-service.cds
 │ └── ledger-service.js # Service logic
 ├── test/
